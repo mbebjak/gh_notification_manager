@@ -38,6 +38,6 @@ Notifications from the `QualityUnit/QuCloud` repository — mark as done unless 
 
 Notifications from the `QualityUnit/PostAffiliatePro` repository — mark as done unless the reason is `mention` or `team_mention`.
 
-## Already covered by aharsani or dmolnarqu
+## Review not requested from me directly
 
-If `aharsani` or `dmolnarqu` has already submitted a review on the PR (check `/pulls/{number}/reviews`), and I (`mbebjak`) am NOT in `requested_reviewers`, mark as done. Being only in `requested_reviewers` without a submitted review doesn't count — I still want to see those.
+If the notification is about a PullRequest and I (`mbebjak`) am NOT individually listed in `requested_reviewers` (fetch the PR details from `subject.url`), mark it as done. A request to one of my teams (`requested_teams`) doesn't count. Exceptions: keep it if the reason is `mention` or `team_mention`, or if I am the PR author.
