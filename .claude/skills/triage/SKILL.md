@@ -47,5 +47,10 @@ description: Triage GitHub notifications — apply auto-done rules and present r
    ```
 
 5. Immediately mark all auto-done notifications as done (no confirmation needed).
+   Use a separate Bash call per notification (run them in parallel), each a plain command:
+   ```bash
+   gh api --method DELETE /notifications/threads/{thread_id}
+   ```
+   Do NOT wrap these in a `for` loop or `$(...)` substitution. Compound commands don't match the `Bash(gh api:*)` allow rule and get blocked in auto mode.
 
 $ARGUMENTS
