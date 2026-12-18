@@ -41,3 +41,7 @@ Notifications from the `QualityUnit/PostAffiliatePro` repository — mark as don
 ## Review not requested from me directly
 
 If the notification is about a PullRequest and I (`mbebjak`) am NOT individually listed in `requested_reviewers` (fetch the PR details from `subject.url`), mark it as done. A request to one of my teams (`requested_teams`) doesn't count. Exceptions: keep it if the reason is `mention` or `team_mention`, or if I am the PR author.
+
+## CI activity notifications
+
+Notifications with reason `ci_activity` (subject type `CheckSuite`, e.g. "CI workflow run failed for ... branch") — always mark as done.
